@@ -1,3 +1,5 @@
+> Publicado y mantenido por [omaligam](https://github.com/omaligam). Versión renombrada: origen y licencia en [ORIGEN.md](ORIGEN.md).
+
 <p align="center">
   <img src="https://em-content.zobj.net/source/apple/391/rock_1faa8.png" width="80" />
 </p>
